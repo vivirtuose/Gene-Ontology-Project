@@ -1,0 +1,7 @@
+# Q09 - GO hierarchy: all ancestors of "base-excision repair" (GO:0006284)
+# through is_a and part_of, with their depth.
+SELECT DISTINCT ?ancestor ?label ?depth WHERE {
+  obo:GO_0006284 (rdfs:subClassOf|obo:BFO_0000050)+ ?ancestor .
+  ?ancestor rdfs:label ?label ; dl:depth ?depth .
+}
+ORDER BY DESC(?depth) ?label

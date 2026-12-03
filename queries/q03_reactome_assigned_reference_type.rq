@@ -1,0 +1,13 @@
+# Q03 - Candidate C1 (direct derivation): BP annotations assigned by Reactome.
+# Is the cited Reactome object a pathway or a reaction, and is the annotated
+# gene a member of that pathway (or of one of its sub-pathways)?
+SELECT ?reference_kind ?gene_is_member (COUNT(DISTINCT ?a) AS ?n_annotations) WHERE {
+  ?a dl:assignedBy/rdfs:label "Reactome" ;
+     dl:geneProduct ?gene ;
+     dl:reference ?r ;
+     dl:sourceFile ?src .
+  FILTER(STRENDS(STR(?src), "/goa_human"))
+  BIND(IF(EXISTS { ?r a dl:Pathway }, "pathway", "reaction_or_other_event") AS ?reference_kind)
+  BIND(EXISTS { ?r dl:hasSubPathway* ?sub . ?gene dl:memberOf ?sub } AS ?gene_is_member)
+}
+GROUP BY ?reference_kind ?gene_is_member

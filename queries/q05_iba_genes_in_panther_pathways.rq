@@ -1,0 +1,13 @@
+# Q05 - Candidate C2 (common basis): IBA annotations (PANTHER tree node in
+# With/From) of genes that are also members of a PANTHER pathway.
+SELECT ?pathway (COUNT(DISTINCT ?gene) AS ?n_genes) (COUNT(DISTINCT ?a) AS ?n_iba_annotations) WHERE {
+  ?a dl:evidenceCode/rdfs:label "IBA" ;
+     dl:withFromPantherNode ?ptn ;
+     dl:geneProduct ?gene .
+  ?gene dl:memberOf ?pw .
+  ?pw dl:resource ?res ; rdfs:label ?pathway .
+  FILTER(STRENDS(STR(?res), "/PANTHER"))
+}
+GROUP BY ?pathway
+ORDER BY DESC(?n_iba_annotations)
+LIMIT 30

@@ -1,0 +1,50 @@
+# Parameters of the data-preparation pipeline (scripts/build_tables.py,
+# scripts/build_rdf.py, scripts/eda_2d.py). Nothing is hard-coded in the code.
+
+sources_config: config/data_sources.yaml
+output_dir: data/processed
+figures_dir: results/eda
+
+taxon: "taxon:9606"            # Homo sapiens only (subject, section 3)
+
+# Aspects kept in the RDF graph and in the spreadsheet annotation sheet.
+# The 2D TSV keeps all three aspects so that BP can be put in context.
+aspects_graph: [P]
+aspects_spreadsheet: [P]
+
+# GO evidence codes grouped as in the GO documentation
+# (https://geneontology.org/docs/guide-go-evidence-codes/).
+evidence_groups:
+  experimental: [EXP, IDA, IPI, IMP, IGI, IEP]
+  high_throughput: [HTP, HDA, HMP, HGI, HEP]
+  phylogenetic: [IBA, IBD, IKR, IRD]
+  computational: [ISS, ISO, ISA, ISM, IGC, RCA]
+  author_statement: [TAS, NAS]
+  curator_statement: [IC, ND]
+  electronic: [IEA]
+
+# BP branches reported separately (subject 4.1 gives the first two as examples).
+bp_branches:
+  GO:0006281: DNA repair
+  GO:0050896: response to stimulus
+  GO:0007165: signal transduction
+  GO:0008152: metabolic process
+  GO:0002376: immune system process
+  GO:0007049: cell cycle
+
+# Ontology relations followed when propagating to ancestors (go-basic is
+# acyclic over is_a + part_of).
+propagation_relations: [is_a, part_of]
+
+# Resources whose assigned_by value marks a pathway database as producer.
+pathway_assigned_by: [Reactome]
+
+spreadsheet:
+  path: data/processed/go_pathways_2D.xlsx
+  max_rows_per_sheet: 1048575   # Excel limit minus the header row
+
+rdf:
+  ntriples: data/processed/go_provenance_graph.nt.gz
+  store_dir: data/processed/oxigraph_store
+  # project vocabulary; example.org is reserved, so it never clashes with a real namespace
+  base_iri: "https://example.org/data-leakage/"

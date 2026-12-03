@@ -1,0 +1,37 @@
+format-version: 1.2
+data-version: releases/test
+
+[Term]
+id: GO:0008150
+name: biological_process
+namespace: biological_process
+
+[Term]
+id: GO:0006281
+name: DNA repair
+namespace: biological_process
+alt_id: GO:0000001
+is_a: GO:0008150 ! biological_process
+
+[Term]
+id: GO:0006284
+name: base-excision repair
+namespace: biological_process
+is_a: GO:0006281 ! DNA repair
+
+[Term]
+id: GO:0045008
+name: depyrimidination
+namespace: biological_process
+relationship: part_of GO:0006284 ! base-excision repair
+
+[Term]
+id: GO:9999999
+name: obsolete thing
+namespace: biological_process
+is_obsolete: true
+replaced_by: GO:0006281
+
+[Typedef]
+id: part_of
+name: part of

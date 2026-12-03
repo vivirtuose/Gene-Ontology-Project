@@ -1,0 +1,10 @@
+# Q08 - Pathway hierarchy: every lowest-level Reactome pathway of TP53
+# (UniProtKB P04637) with its top-level ancestor(s).
+SELECT DISTINCT ?top_level ?pathway WHERE {
+  up:P04637 dl:memberOf ?pw .
+  ?pw dl:resource ?res ; rdfs:label ?pathway .
+  FILTER(STRENDS(STR(?res), "/Reactome"))
+  ?top dl:hasSubPathway* ?pw ; rdfs:label ?top_level .
+  FILTER NOT EXISTS { ?parent dl:hasSubPathway ?top }
+}
+ORDER BY ?top_level ?pathway

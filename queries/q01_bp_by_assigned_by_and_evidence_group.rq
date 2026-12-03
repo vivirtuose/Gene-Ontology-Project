@@ -1,0 +1,13 @@
+# Q01 - Who produces the human BP annotations, and with which kind of evidence?
+# Counts positive (non-NOT) GOA annotations per assigned_by x evidence group.
+SELECT ?assigned_by ?evidence_group (COUNT(?a) AS ?n_annotations) WHERE {
+  ?a a dl:Annotation ;
+     dl:sourceFile ?src ;
+     dl:negated false ;
+     dl:assignedBy/rdfs:label ?assigned_by ;
+     dl:evidenceCode/dl:evidenceGroup ?g .
+  FILTER(STRENDS(STR(?src), "/goa_human"))
+  BIND(STRAFTER(STR(?g), "evidence-group/") AS ?evidence_group)
+}
+GROUP BY ?assigned_by ?evidence_group
+ORDER BY DESC(?n_annotations)

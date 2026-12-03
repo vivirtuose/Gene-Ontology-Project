@@ -1,0 +1,5 @@
+!gaf-version: 2.2
+!generated-by: test
+UniProtKB	P00001	GENE1	involved_in	GO:0006284	PMID:1|GO_REF:0000033	IBA	PANTHER:PTN000001|UniProtKB:Q1	P	name		protein	taxon:9606	20260101	GO_Central		UniProtKB:P00001
+UniProtKB	P00002	GENE2	NOT|involved_in	GO:0000001	REACTOME:R-HSA-1	TAS		P	name		protein	taxon:9606|taxon:562	20260101	Reactome		UniProtKB:P00002-2
+UniProtKB	P00003	GENE3	involved_in	GO:0006281	PMID:2	IDA		P	name		protein	taxon:10090	20260101	MGI		UniProtKB:P00003

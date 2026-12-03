@@ -1,0 +1,16 @@
+# Q11 - GO vs pathway agreement on one theme: genes with a BP annotation,
+# crossed by "annotated to DNA repair or a descendant" and "member of the
+# Reactome DNA Repair hierarchy (R-HSA-73894)". Each set is computed once.
+SELECT ?in_go_dna_repair ?in_reactome_dna_repair (COUNT(?gene) AS ?n_genes) WHERE {
+  { SELECT DISTINCT ?gene WHERE { ?a a dl:Annotation ; dl:geneProduct ?gene } }
+  OPTIONAL { SELECT DISTINCT ?gene (true AS ?go_flag) WHERE {
+      ?t (rdfs:subClassOf|obo:BFO_0000050)* obo:GO_0006281 .
+      ?a2 dl:goTerm ?t ; dl:negated false ; dl:geneProduct ?gene . } }
+  OPTIONAL { SELECT DISTINCT ?gene (true AS ?r_flag) WHERE {
+      reactome:R-HSA-73894 dl:hasSubPathway* ?sub .
+      ?gene dl:memberOf ?sub . } }
+  BIND(BOUND(?go_flag) AS ?in_go_dna_repair)
+  BIND(BOUND(?r_flag) AS ?in_reactome_dna_repair)
+}
+GROUP BY ?in_go_dna_repair ?in_reactome_dna_repair
+ORDER BY ?in_go_dna_repair ?in_reactome_dna_repair

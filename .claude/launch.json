@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "sparql",
+      "runtimeExecutable": ".tools/oxigraph/Scripts/oxigraph.exe",
+      "runtimeArgs": ["serve-read-only", "--location", "data/processed/oxigraph_store", "--bind", "localhost:7878", "--union-default-graph", "--timeout-s", "600"],
+      "port": 7878
+    }
+  ]
+}

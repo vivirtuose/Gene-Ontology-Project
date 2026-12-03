@@ -1,0 +1,14 @@
+# Reproducible environment (conda / mamba / pixi import).
+# Exact package versions are pinned in requirements.txt (pip freeze of the
+# environment used to build data/processed/ on 2026-12-03, Python 3.14.3).
+#   conda env create -f environment.yml && conda activate data-leakage
+# Without conda:
+#   python -m venv .venv && .venv/Scripts/python -m pip install -r requirements.txt
+name: data-leakage
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - pip
+  - pip:
+      - -r requirements.txt

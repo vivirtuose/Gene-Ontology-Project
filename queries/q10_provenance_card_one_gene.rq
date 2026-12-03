@@ -1,0 +1,17 @@
+# Q10 - Provenance card of one gene (TP53): every BP annotation with its
+# evidence, producer, references, PANTHER tree node and matching GO-CAM model.
+SELECT ?go_term ?evidence_code ?assigned_by
+       (GROUP_CONCAT(DISTINCT STR(?ref); separator="|") AS ?references)
+       (SAMPLE(?ptn) AS ?panther_node) (SAMPLE(?m) AS ?gocam_model) WHERE {
+  ?a dl:geneProduct up:P04637 ;
+     dl:goTerm/rdfs:label ?go_term ;
+     dl:evidenceCode/rdfs:label ?evidence_code ;
+     dl:assignedBy/rdfs:label ?assigned_by ;
+     dl:sourceFile ?src .
+  FILTER(STRENDS(STR(?src), "/goa_human"))
+  OPTIONAL { ?a dl:reference ?ref }
+  OPTIONAL { ?a dl:withFromPantherNode ?ptn }
+  OPTIONAL { ?a dl:sameGeneTermInGoCam ?m }
+}
+GROUP BY ?a ?go_term ?evidence_code ?assigned_by
+ORDER BY ?go_term ?evidence_code

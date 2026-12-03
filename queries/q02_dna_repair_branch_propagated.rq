@@ -1,0 +1,13 @@
+# Q02 - Propagation along the GO DAG: annotations to "DNA repair" (GO:0006281)
+# or to any descendant (is_a or part_of), per producing resource.
+SELECT ?assigned_by (COUNT(DISTINCT ?gene) AS ?n_genes) (COUNT(DISTINCT ?a) AS ?n_annotations) WHERE {
+  ?term (rdfs:subClassOf|obo:BFO_0000050)* obo:GO_0006281 .
+  ?a dl:goTerm ?term ;
+     dl:geneProduct ?gene ;
+     dl:negated false ;
+     dl:sourceFile ?src ;
+     dl:assignedBy/rdfs:label ?assigned_by .
+  FILTER(STRENDS(STR(?src), "/goa_human"))
+}
+GROUP BY ?assigned_by
+ORDER BY DESC(?n_genes)

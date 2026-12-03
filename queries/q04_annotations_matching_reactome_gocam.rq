@@ -1,0 +1,12 @@
+# Q04 - Candidate C1 via GO-CAM: annotations whose (gene, GO term) pair also
+# appears in a production GO-CAM model imported from Reactome (Pathways2GO).
+SELECT ?assigned_by ?evidence_code (COUNT(DISTINCT ?a) AS ?n_annotations) (COUNT(DISTINCT ?m) AS ?n_models) WHERE {
+  ?a dl:sameGeneTermInGoCam ?m ;
+     dl:sourceFile ?src ;
+     dl:assignedBy/rdfs:label ?assigned_by ;
+     dl:evidenceCode/rdfs:label ?evidence_code .
+  ?m dl:importedFromReactome true .
+  FILTER(STRENDS(STR(?src), "/goa_human"))
+}
+GROUP BY ?assigned_by ?evidence_code
+ORDER BY DESC(?n_annotations)

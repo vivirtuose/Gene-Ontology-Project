@@ -1,0 +1,11 @@
+# Q12 - Specificity of annotations: evidence group by depth of the annotated
+# GO term (longest is_a/part_of path to the BP root).
+SELECT ?depth ?evidence_group (COUNT(?a) AS ?n_annotations) WHERE {
+  ?a dl:goTerm/dl:depth ?depth ;
+     dl:evidenceCode/dl:evidenceGroup ?g ;
+     dl:sourceFile ?src .
+  FILTER(STRENDS(STR(?src), "/goa_human"))
+  BIND(STRAFTER(STR(?g), "evidence-group/") AS ?evidence_group)
+}
+GROUP BY ?depth ?evidence_group
+ORDER BY ?depth ?evidence_group

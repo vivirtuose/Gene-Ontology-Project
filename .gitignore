@@ -1,1 +1,17 @@
-data/
+
+.venv/
+__pycache__/
+.pytest_cache/
+# rebuilt by scripts/build_rdf.py (416 MB); the N-Triples dump is kept instead
+data/processed/oxigraph_store/
+*.part
+# local tools (Oxigraph SPARQL server CLI), not part of the pipeline
+.tools/
+
+# over GitHub's 100 MB file limit: re-fetched by scripts/download_data.py,
+# checked against the sha256 in data/MANIFEST.tsv
+data/reactome/UniProt2Reactome_All_Levels.txt
+# local uncompressed copies of tracked .gz files
+data/HUMAN-uniprot.gaf/
+data/gene_association.reactome/
+data/processed/simple/*/

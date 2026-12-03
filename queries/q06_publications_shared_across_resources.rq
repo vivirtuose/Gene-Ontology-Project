@@ -1,0 +1,15 @@
+# Q06 - Candidate C3 (shared reference): PubMed articles cited by BP
+# annotations from at least two different producing resources.
+SELECT ?pmid (COUNT(DISTINCT ?res) AS ?n_resources) (COUNT(DISTINCT ?gene) AS ?n_genes)
+       (GROUP_CONCAT(DISTINCT ?res_label; separator="|") AS ?resources) WHERE {
+  ?a dl:reference ?pmid ;
+     dl:assignedBy ?res ;
+     dl:geneProduct ?gene ;
+     dl:sourceFile ?src .
+  ?res rdfs:label ?res_label .
+  FILTER(STRSTARTS(STR(?pmid), "http://identifiers.org/pubmed/") && STRENDS(STR(?src), "/goa_human"))
+}
+GROUP BY ?pmid
+HAVING (COUNT(DISTINCT ?res) >= 2)
+ORDER BY DESC(?n_resources) DESC(?n_genes)
+LIMIT 30

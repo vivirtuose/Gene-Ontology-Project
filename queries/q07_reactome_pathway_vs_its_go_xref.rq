@@ -1,0 +1,33 @@
+# Q07 - Concordance built in: for Reactome pathways of the DNA Repair
+# hierarchy (R-HSA-73894) that are cross-referenced to a GO BP term, how many
+# member genes carry that term (directly or via a descendant), and how many
+# still do once Reactome-assigned annotations are set aside?
+# Each block is computed once as a sub-query and joined (much faster than a
+# per-gene EXISTS with a property path). Remove the R-HSA-73894 patterns to
+# run it on every cross-referenced pathway.
+SELECT ?pathway ?go_term (COUNT(?gene) AS ?n_members)
+       (SUM(COALESCE(?any, 0)) AS ?n_with_term)
+       (SUM(COALESCE(?other, 0)) AS ?n_with_term_not_from_reactome) WHERE {
+  { SELECT DISTINCT ?pw ?go ?gene WHERE {
+      reactome:R-HSA-73894 dl:hasSubPathway* ?pw .
+      ?pw dl:goXref ?go .
+      ?go dl:aspect "P" .
+      ?pw dl:hasSubPathway* ?sub .
+      ?gene dl:memberOf ?sub .
+  } }
+  OPTIONAL { SELECT DISTINCT ?go ?gene (1 AS ?any) WHERE {
+      { SELECT DISTINCT ?go WHERE { reactome:R-HSA-73894 dl:hasSubPathway* ?p1 . ?p1 dl:goXref ?go } }
+      ?t (rdfs:subClassOf|obo:BFO_0000050)* ?go .
+      ?a dl:goTerm ?t ; dl:negated false ; dl:geneProduct ?gene .
+  } }
+  OPTIONAL { SELECT DISTINCT ?go ?gene (1 AS ?other) WHERE {
+      { SELECT DISTINCT ?go WHERE { reactome:R-HSA-73894 dl:hasSubPathway* ?p2 . ?p2 dl:goXref ?go } }
+      ?t (rdfs:subClassOf|obo:BFO_0000050)* ?go .
+      ?a dl:goTerm ?t ; dl:negated false ; dl:geneProduct ?gene ; dl:assignedBy ?r .
+      FILTER(!STRENDS(STR(?r), "/Reactome"))
+  } }
+  ?pw rdfs:label ?pathway .
+  ?go rdfs:label ?go_term .
+}
+GROUP BY ?pathway ?go_term
+ORDER BY DESC(?n_members)
