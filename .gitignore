@@ -15,3 +15,5 @@ data/reactome/UniProt2Reactome_All_Levels.txt
 data/HUMAN-uniprot.gaf/
 data/gene_association.reactome/
 data/processed/simple/*/
+# Office lock files
+~$*

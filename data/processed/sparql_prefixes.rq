@@ -1,0 +1,13 @@
+PREFIX dl: <https://example.org/data-leakage/vocab#>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX up: <http://purl.uniprot.org/uniprot/>
+PREFIX pubmed: <http://identifiers.org/pubmed/>
+PREFIX goref: <http://identifiers.org/GO_REF:>
+PREFIX reactome: <https://reactome.org/content/detail/>
+PREFIX pthr: <http://identifiers.org/panther.family:>
+PREFIX pthrpw: <http://identifiers.org/panther.pathway:>
+PREFIX pathbank: <https://pathbank.org/view/>
+PREFIX gomodel: <http://model.geneontology.org/>

@@ -1,0 +1,7 @@
+source_file	aspect	n_lines	n_negated	n_gene_products	n_go_terms	n_assigned_by	n_evidence_codes
+goa_human	C	282721	253	32393	1949	33	20
+goa_human	F	422156	631	27098	4880	37	18
+goa_human	P	205599	613	31621	11200	35	20
+reactome_gaf	C	89444	0	9321	106	1	1
+reactome_gaf	F	4750	0	2256	961	1	2
+reactome_gaf	P	3092	0	2057	560	1	1

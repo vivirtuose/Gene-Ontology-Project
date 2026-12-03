@@ -1,0 +1,28 @@
+pathway	go_term	n_members	n_with_term	n_with_term_not_from_reactome
+DNA Repair	DNA repair	346	214	209
+DNA Double-Strand Break Repair	double-strand break repair	191	79	76
+Homology Directed Repair	double-strand break repair via homologous recombination	123	37	35
+Nucleotide Excision Repair	nucleotide-excision repair	108	38	36
+Global Genome Nucleotide Excision Repair (GG-NER)	global genome nucleotide-excision repair	84	2	0
+Transcription-Coupled Nucleotide Excision Repair (TC-NER)	transcription-coupled nucleotide-excision repair	76	10	10
+Base Excision Repair	base-excision repair	71	25	22
+Nonhomologous End-Joining (NHEJ)	double-strand break repair via nonhomologous end joining	51	15	14
+DNA Damage Bypass	translesion synthesis	48	18	15
+Base-Excision Repair, AP Site Formation	base-excision repair, AP site formation	43	11	4
+Depyrimidination	depyrimidination	41	8	0
+Dual Incision in GG-NER	nucleotide-excision repair	41	23	23
+DNA Damage Recognition in GG-NER	nucleotide-excision repair, DNA damage recognition	38	0	0
+Resolution of Abasic Sites (AP sites)	base-excision repair, gap-filling	38	11	2
+Fanconi Anemia Pathway	interstrand cross-link repair	38	21	20
+Depurination	depurination	36	4	0
+Recognition of DNA damage by PCNA-containing replication complex	positive regulation of error-prone translesion synthesis	30	1	0
+Resolution of D-loop Structures through Synthesis-Dependent Strand Annealing (SDSA)	double-strand break repair via synthesis-dependent strand annealing	27	4	4
+Gap-filling DNA repair synthesis and ligation in GG-NER	nucleotide-excision repair, DNA gap filling	25	4	4
+Translesion Synthesis by POLH	error-free translesion synthesis	19	2	0
+Translesion synthesis by POLI	error-prone translesion synthesis	17	4	3
+Translesion synthesis by POLK	error-prone translesion synthesis	17	4	4
+Translesion synthesis by REV1	error-prone translesion synthesis	16	3	3
+Mismatch Repair	mismatch repair	15	12	11
+Reversal of alkylation damage by DNA dioxygenases	DNA alkylation repair	7	6	6
+Abasic sugar-phosphate removal via the single-nucleotide replacement pathway	base-excision repair	2	2	2
+MGMT-mediated DNA damage reversal	DNA alkylation repair	1	0	0

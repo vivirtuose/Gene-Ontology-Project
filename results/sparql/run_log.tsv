@@ -1,0 +1,13 @@
+query	n_rows	seconds
+q01_bp_by_assigned_by_and_evidence_group	81	17.2
+q02_dna_repair_branch_propagated	16	71.4
+q03_reactome_assigned_reference_type	3	2.5
+q04_annotations_matching_reactome_gocam	34	0.7
+q05_iba_genes_in_panther_pathways	30	5.0
+q06_publications_shared_across_resources	30	32.5
+q07_reactome_pathway_vs_its_go_xref	27	162.4
+q08_reactome_hierarchy_of_one_gene	46	0.1
+q09_go_ancestors_of_a_term	14	0.0
+q10_provenance_card_one_gene	159	0.1
+q11_dna_repair_go_vs_reactome_2x2	4	76.9
+q12_evidence_group_by_term_depth	103	21.5

@@ -1,0 +1,16 @@
+GO: 48,340 terms, data-version releases/2026-07-26
+GOA human: 910,476 lines with taxon:9606
+Reactome GAF: 97,286 lines with taxon:9606
+GO-CAM: 1,510 human models, 23,564 assertions
+PathBank: files missing, PathBank columns left empty
+pathways: 3,048; memberships (direct level): 60,841
+gene_products table: 39,847 rows
+annotations table: 1,007,762 rows x 52 columns
+wrote data\processed\go_terms.tsv.gz (48,340 rows)
+wrote data\processed\pathways.tsv.gz (3,048 rows)
+wrote data\processed\pathway_membership.tsv.gz (60,841 rows)
+wrote data\processed\gene_products.tsv.gz (39,847 rows)
+wrote data\processed\annotations.tsv.gz (1,007,762 rows)
+wrote data\processed\gocam_models.tsv.gz (1,510 rows)
+wrote data\processed\gocam_assertions.tsv.gz (23,564 rows)
+wrote data\processed\panther_goslim.tsv.gz (484,960 rows)

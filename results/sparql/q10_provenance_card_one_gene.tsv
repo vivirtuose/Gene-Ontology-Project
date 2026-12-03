@@ -1,0 +1,160 @@
+go_term	evidence_code	assigned_by	references	panther_node	gocam_model
+DNA damage response	IDA	ARUK-UCL	http://identifiers.org/pubmed/30089260		http://model.geneontology.org/69d8496c00003152
+DNA damage response	IDA	UniProt	http://identifiers.org/pubmed/17938203		http://model.geneontology.org/69d8496c00003152
+DNA damage response	IDA	MGI	http://identifiers.org/pubmed/14744935		http://model.geneontology.org/69d8496c00003152
+DNA damage response	IDA	BHF-UCL	http://identifiers.org/pubmed/15710329		http://model.geneontology.org/69d8496c00003152
+DNA damage response	IMP	UniProt	http://identifiers.org/pubmed/24356969		http://model.geneontology.org/69d8496c00003152
+DNA damage response, signal transduction by p53 class mediator	IDA	CAFA	http://identifiers.org/pubmed/16213212		http://model.geneontology.org/6690711d00001696
+DNA damage response, signal transduction by p53 class mediator	IDA	UniProt	http://identifiers.org/pubmed/29681526		http://model.geneontology.org/6690711d00001696
+DNA damage response, signal transduction by p53 class mediator	IDA	BHF-UCL	http://identifiers.org/pubmed/15149599		http://model.geneontology.org/6690711d00001696
+DNA damage response, signal transduction by p53 class mediator	IMP	BHF-UCL	http://identifiers.org/pubmed/7958916		http://model.geneontology.org/6690711d00001696
+DNA damage response, signal transduction by p53 class mediator	IMP	BHF-UCL	http://identifiers.org/pubmed/20160708		http://model.geneontology.org/6690711d00001696
+DNA damage response, signal transduction by p53 class mediator	IMP	CAFA	http://identifiers.org/pubmed/16213212		http://model.geneontology.org/6690711d00001696
+DNA damage response, signal transduction by p53 class mediator	IMP	UniProt	http://identifiers.org/pubmed/16479015		http://model.geneontology.org/6690711d00001696
+ER overload response	IDA	MGI	http://identifiers.org/pubmed/14744935		
+Ras protein signal transduction	IEP	BHF-UCL	http://identifiers.org/pubmed/9054499		
+apoptotic process	IEA	InterPro	http://identifiers.org/GO_REF:0000002		
+apoptotic signaling pathway	IEA	UniProt	http://identifiers.org/GO_REF:0000117		
+autophagy	IMP	CAFA	http://identifiers.org/pubmed/23629966		
+bone marrow development	IMP	UniProt	http://identifiers.org/pubmed/30146126		
+cellular response to UV	IDA	CAFA	http://identifiers.org/pubmed/16213212		
+cellular response to actinomycin D	IDA	CAFA	http://identifiers.org/pubmed/15314173		
+cellular response to gamma radiation	IDA	CAFA	http://identifiers.org/pubmed/16213212		
+cellular response to glucose starvation	IDA	MGI	http://identifiers.org/pubmed/14744935		
+cellular response to glucose starvation	IDA	UniProt	http://identifiers.org/pubmed/21471221		
+cellular response to hypoxia	IEA	UniProt	http://identifiers.org/GO_REF:0000117		
+cellular response to hypoxia	IEP	UniProt	http://identifiers.org/pubmed/20810912		
+cellular response to ionizing radiation	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		
+cellular response to ionizing radiation	IMP	BHF-UCL	http://identifiers.org/pubmed/20160708		
+cellular response to xenobiotic stimulus	IEP	UniProt	http://identifiers.org/pubmed/20810912		
+cellular senescence	IMP	GO_Central	http://identifiers.org/pubmed/12080348		
+circadian behavior	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		
+circadian behavior	ISS	UniProt	http://identifiers.org/GO_REF:0000024		
+circadian rhythm	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		
+determination of adult lifespan	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		
+determination of adult lifespan	ISS	BHF-UCL	http://identifiers.org/GO_REF:0000024		
+entrainment of circadian clock by photoperiod	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		
+entrainment of circadian clock by photoperiod	ISS	UniProt	http://identifiers.org/GO_REF:0000024		
+hematopoietic progenitor cell differentiation	IMP	UniProt	http://identifiers.org/pubmed/30146126		
+hematopoietic stem cell differentiation	IMP	UniProt	http://identifiers.org/pubmed/30146126		
+intracellular protein localization	IDA	UniProt	http://identifiers.org/pubmed/15340061		
+intracellular protein localization	IDA	UniProt	http://identifiers.org/pubmed/16507995		
+intrinsic apoptotic signaling pathway	TAS	HGNC-UCL	http://identifiers.org/pubmed/16462759		
+intrinsic apoptotic signaling pathway by p53 class mediator	IMP	BHF-UCL	http://identifiers.org/pubmed/12172011		http://model.geneontology.org/69b3372b00001963
+intrinsic apoptotic signaling pathway by p53 class mediator	IMP	UniProt	http://identifiers.org/pubmed/16322561		http://model.geneontology.org/69b3372b00001963
+intrinsic apoptotic signaling pathway by p53 class mediator	IMP	CAFA	http://identifiers.org/pubmed/17310983		http://model.geneontology.org/69b3372b00001963
+intrinsic apoptotic signaling pathway in response to DNA damage by p53 class mediator	IBA	GO_Central	http://identifiers.org/GO_REF:0000033	https://example.org/data-leakage/panther-node/PTN000154790	
+intrinsic apoptotic signaling pathway in response to DNA damage by p53 class mediator	IDA	UniProt	http://identifiers.org/pubmed/17403783		
+intrinsic apoptotic signaling pathway in response to DNA damage by p53 class mediator	IDA	MGI	http://identifiers.org/pubmed/14654789		
+intrinsic apoptotic signaling pathway in response to DNA damage by p53 class mediator	IDA	MGI	http://identifiers.org/pubmed/14744935		
+intrinsic apoptotic signaling pathway in response to DNA damage by p53 class mediator	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		
+intrinsic apoptotic signaling pathway in response to DNA damage by p53 class mediator	IMP	CAFA	http://identifiers.org/pubmed/16213212		
+intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		
+mRNA transcription	IMP	UniProt	http://identifiers.org/pubmed/16479015		
+mitotic G1 DNA damage checkpoint signaling	IMP	BHF-UCL	http://identifiers.org/pubmed/7958916		
+negative regulation of DNA metabolic process	IEA	UniProt	http://identifiers.org/GO_REF:0000117		
+negative regulation of DNA-templated transcription	IDA	ComplexPortal	http://identifiers.org/pubmed/9271120		
+negative regulation of DNA-templated transcription	IDA	UniProt	http://identifiers.org/pubmed/24051492		
+negative regulation of DNA-templated transcription	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		
+negative regulation of DNA-templated transcription	IMP	CAFA	http://identifiers.org/pubmed/23629966		
+negative regulation of DNA-templated transcription	NAS	ComplexPortal	http://identifiers.org/pubmed/16492744		
+negative regulation of G1 to G0 transition	IDA	CAFA	http://identifiers.org/pubmed/15314173		
+negative regulation of G1 to G0 transition	IMP	UniProt	http://identifiers.org/pubmed/21471221		
+negative regulation of apoptotic process	IDA	UniProt	http://identifiers.org/pubmed/16131611		
+negative regulation of apoptotic process	IGI	BHF-UCL	http://identifiers.org/pubmed/12433990		
+negative regulation of apoptotic process	IGI	BHF-UCL	http://identifiers.org/pubmed/12203124		
+negative regulation of apoptotic process	IMP	CACAO	http://identifiers.org/pubmed/20124405		
+negative regulation of cell growth	IMP	UniProt	http://identifiers.org/pubmed/8986812		
+negative regulation of cell population proliferation	IDA	CACAO	http://identifiers.org/pubmed/22783376		
+negative regulation of cell population proliferation	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		
+negative regulation of cell population proliferation	IMP	AgBase	http://identifiers.org/pubmed/12730672		
+negative regulation of cell population proliferation	ISS	ARUK-UCL	http://identifiers.org/pubmed/30514107		
+negative regulation of cell population proliferation	ISS	BHF-UCL	http://identifiers.org/GO_REF:0000024		
+negative regulation of fibroblast proliferation	IMP	UniProt	http://identifiers.org/pubmed/10962037		
+negative regulation of helicase activity	TAS	UniProt	http://identifiers.org/pubmed/7663514		
+negative regulation of pentose-phosphate shunt	IMP	CACAO	http://identifiers.org/pubmed/21336310		
+negative regulation of telomere maintenance via telomerase	IDA	BHF-UCL	http://identifiers.org/pubmed/10597287		
+negative regulation of transcription by RNA polymerase II	IDA	UniProt	http://identifiers.org/pubmed/15340061		
+negative regulation of transcription by RNA polymerase II	IDA	ARUK-UCL	http://identifiers.org/pubmed/10329733		
+negative regulation of transcription by RNA polymerase II	ISS	BHF-UCL	http://identifiers.org/pubmed/19749791		
+nucleotide-excision repair	IMP	UniProt	http://identifiers.org/pubmed/7663514		
+oligodendrocyte apoptotic process	IDA	UniProt	http://identifiers.org/pubmed/7720704		
+oxidative stress-induced premature senescence	IMP	BHF-UCL	http://identifiers.org/pubmed/19951988		
+positive regulation of DNA-templated transcription	IDA	CACAO	http://identifiers.org/pubmed/20378837		
+positive regulation of DNA-templated transcription	IDA	UniProt	http://identifiers.org/pubmed/17403783		
+positive regulation of DNA-templated transcription	IDA	UniProt	http://identifiers.org/pubmed/16322561		
+positive regulation of DNA-templated transcription	IEA	UniProt	http://identifiers.org/GO_REF:0000117		
+positive regulation of DNA-templated transcription	IMP	UniProt	http://identifiers.org/pubmed/20096447		
+positive regulation of RNA polymerase II transcription preinitiation complex assembly	IDA	BHF-UCL	http://identifiers.org/pubmed/24289924		
+positive regulation of apoptotic process	IDA	UniProt	http://identifiers.org/pubmed/12667443		
+positive regulation of apoptotic process	IDA	UniProt	http://identifiers.org/pubmed/20959462		
+positive regulation of apoptotic process	IDA	UniProt	http://identifiers.org/pubmed/15565177		
+positive regulation of cellular senescence	IDA	UniProt	http://identifiers.org/pubmed/29474172		http://model.geneontology.org/62183af000000520
+positive regulation of cellular senescence	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		http://model.geneontology.org/62183af000000520
+positive regulation of cellular senescence	ISS	BHF-UCL	http://identifiers.org/GO_REF:0000024		http://model.geneontology.org/62183af000000520
+positive regulation of execution phase of apoptosis	IMP	AgBase	http://identifiers.org/pubmed/14985081		
+positive regulation of gene expression	IDA	BHF-UCL	http://identifiers.org/pubmed/26100857		
+positive regulation of gene expression	IDA	CAFA	http://identifiers.org/pubmed/15314173		
+positive regulation of gene expression	IDA	BHF-UCL	http://identifiers.org/pubmed/20332243		
+positive regulation of gene expression	IMP	CAFA	http://identifiers.org/pubmed/19160485		
+positive regulation of gene expression	ISS	ARUK-UCL	http://identifiers.org/GO_REF:0000024		
+positive regulation of intrinsic apoptotic signaling pathway	IMP	UniProt	http://identifiers.org/pubmed/14963330		
+positive regulation of intrinsic apoptotic signaling pathway	IMP	UniProt	http://identifiers.org/pubmed/27031958		
+positive regulation of intrinsic apoptotic signaling pathway	ISS	UniProt	http://identifiers.org/GO_REF:0000024		
+positive regulation of miRNA transcription	IDA	BHF-UCL	http://identifiers.org/pubmed/20546595		
+positive regulation of miRNA transcription	IGI	BHF-UCL	http://identifiers.org/pubmed/22499991		
+positive regulation of miRNA transcription	IGI	BHF-UCL	http://identifiers.org/pubmed/22499991		
+positive regulation of miRNA transcription	IGI	BHF-UCL	http://identifiers.org/pubmed/22499991		
+positive regulation of miRNA transcription	IMP	ARUK-UCL	http://identifiers.org/pubmed/22578566		
+positive regulation of miRNA transcription	IMP	ARUK-UCL	http://identifiers.org/pubmed/30089260		
+positive regulation of miRNA transcription	IMP	ARUK-UCL	http://identifiers.org/pubmed/30089260		
+positive regulation of programmed necrotic cell death	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		
+positive regulation of reactive oxygen species metabolic process	IMP	BHF-UCL	http://identifiers.org/pubmed/20160708		
+positive regulation of release of cytochrome c from mitochondria	IDA	UniProt	http://identifiers.org/pubmed/14963330		
+positive regulation of thymocyte apoptotic process	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		
+positive regulation of thymocyte apoptotic process	ISS	BHF-UCL	http://identifiers.org/GO_REF:0000024		
+positive regulation of transcription by RNA polymerase II	IBA	GO_Central	http://identifiers.org/GO_REF:0000033	https://example.org/data-leakage/panther-node/PTN000893833	
+positive regulation of transcription by RNA polymerase II	IDA	UniProt	http://identifiers.org/pubmed/24652652		
+positive regulation of transcription by RNA polymerase II	IDA	BHF-UCL	http://identifiers.org/pubmed/11672523		
+positive regulation of transcription by RNA polymerase II	IDA	ARUK-UCL	http://identifiers.org/pubmed/17145718		
+positive regulation of transcription by RNA polymerase II	IDA	CAFA	http://identifiers.org/pubmed/17310983		
+positive regulation of transcription by RNA polymerase II	IDA	UniProt	http://identifiers.org/pubmed/20959462		
+positive regulation of transcription by RNA polymerase II	IDA	MGI	http://identifiers.org/pubmed/17599062		
+positive regulation of transcription by RNA polymerase II	IDA	UniProt	http://identifiers.org/pubmed/16131611		
+positive regulation of transcription by RNA polymerase II	IDA	BHF-UCL	http://identifiers.org/pubmed/18549481		
+positive regulation of transcription by RNA polymerase II	IDA	ARUK-UCL	http://identifiers.org/pubmed/30089260		
+positive regulation of transcription by RNA polymerase II	IGI	MGI	http://identifiers.org/pubmed/16061649		
+positive regulation of transcription by RNA polymerase II	IMP	UniProt	http://identifiers.org/pubmed/24356969		
+positive regulation of transcription by RNA polymerase II	IMP	BHF-UCL	http://identifiers.org/pubmed/7958916		
+positive regulation of transcription by RNA polymerase II	IMP	BHF-UCL	http://identifiers.org/pubmed/17146433		
+positive regulation of transcription by RNA polymerase II	ISS	ParkinsonsUK-UCL	http://identifiers.org/GO_REF:0000024		
+protein tetramerization	IEA	InterPro	http://identifiers.org/GO_REF:0000002		
+protein-containing complex assembly	IDA	UniProt	http://identifiers.org/pubmed/12915590		
+regulation of DNA-templated transcription	IDA	UniProt	http://identifiers.org/pubmed/7587074		
+regulation of DNA-templated transcription	IEA	InterPro	http://identifiers.org/GO_REF:0000002		
+regulation of DNA-templated transcription	IMP	CAFA	http://identifiers.org/pubmed/25417702		
+regulation of apoptotic process	IBA	GO_Central	http://identifiers.org/GO_REF:0000033	https://example.org/data-leakage/panther-node/PTN000893833	
+regulation of apoptotic process	IDA	MGI	http://identifiers.org/pubmed/14744935		
+regulation of cell cycle	IDA	BHF-UCL	http://identifiers.org/pubmed/15149599		
+regulation of cell cycle	IGI	BHF-UCL	http://identifiers.org/pubmed/12433990		
+regulation of cell cycle	IGI	BHF-UCL	http://identifiers.org/pubmed/12203124		
+regulation of cell cycle	IMP	BHF-UCL	http://identifiers.org/pubmed/7958916		
+regulation of cell cycle	ISS	ARUK-UCL	http://identifiers.org/pubmed/30514107		
+regulation of cell cycle G2/M phase transition	IMP	UniProt	http://identifiers.org/pubmed/10962037		
+regulation of intrinsic apoptotic signaling pathway	IEA	UniProt	http://identifiers.org/GO_REF:0000117		
+regulation of transcription by RNA polymerase II	IDA	ARUK-UCL	http://identifiers.org/pubmed/30089260		
+replicative senescence	IMP	BHF-UCL	http://identifiers.org/pubmed/19951988		
+response to UV	IEA	UniProt	http://identifiers.org/GO_REF:0000117		
+response to antibiotic	IEP	UniProt	http://identifiers.org/pubmed/20810912		
+response to gamma radiation	IMP	BHF-UCL	http://identifiers.org/pubmed/7958916		
+response to ionizing radiation	IEA	UniProt	http://identifiers.org/GO_REF:0000117		
+response to oxidative stress	IEA	UniProt	http://identifiers.org/GO_REF:0000117		
+response to xenobiotic stimulus	IEA	UniProt	http://identifiers.org/GO_REF:0000117		
+signal transduction by p53 class mediator	IDA	BHF-UCL	http://identifiers.org/pubmed/18549481		http://model.geneontology.org/680ad14200006012
+signal transduction by p53 class mediator	IDA	CAFA	http://identifiers.org/pubmed/15314173		http://model.geneontology.org/680ad14200006012
+signal transduction by p53 class mediator	IDA	UniProt	http://identifiers.org/pubmed/29681526		http://model.geneontology.org/680ad14200006012
+signal transduction by p53 class mediator	IDA	UniProt	http://identifiers.org/pubmed/25384516		http://model.geneontology.org/680ad14200006012
+transcription initiation-coupled chromatin remodeling	IDA	GO_Central	http://identifiers.org/pubmed/16322561		
+tumor necrosis factor-mediated signaling pathway	IGI	BHF-UCL	http://identifiers.org/pubmed/22499991		
+type II interferon-mediated signaling pathway	IEA	Ensembl	http://identifiers.org/GO_REF:0000107		
+viral process	IMP	CACAO	http://identifiers.org/pubmed/22574148		

@@ -1,0 +1,23 @@
+combination	n_proteins
+GO BP + Reactome + PANTHER famille	7259
+GO BP + PANTHER famille	5557
+PANTHER famille	1878
+GO BP + Reactome + PANTHER famille + GO-CAM	1623
+GO BP + Reactome + PANTHER famille + PANTHER pathway	1378
+GO BP + Reactome + PANTHER famille + PANTHER pathway + GO-CAM	800
+Reactome	493
+(aucune : MF/CC seulement)	351
+GO BP + PANTHER famille + PANTHER pathway	344
+GO BP + PANTHER famille + GO-CAM	282
+Reactome + PANTHER famille	265
+GO BP	218
+GO BP + Reactome	96
+GO-CAM	77
+GO BP + PANTHER famille + PANTHER pathway + GO-CAM	27
+PANTHER famille + PANTHER pathway	24
+Reactome + GO-CAM	21
+GO BP + Reactome + GO-CAM	11
+Reactome + PANTHER famille + PANTHER pathway	7
+Reactome + PANTHER famille + GO-CAM	5
+GO BP + GO-CAM	4
+PANTHER famille + GO-CAM	1

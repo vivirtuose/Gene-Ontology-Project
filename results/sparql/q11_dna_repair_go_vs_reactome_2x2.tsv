@@ -1,0 +1,5 @@
+in_go_dna_repair	in_reactome_dna_repair	n_genes
+false	false	31014
+false	true	130
+true	false	264
+true	true	214
