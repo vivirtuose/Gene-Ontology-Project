@@ -1,0 +1,155 @@
+https://geneontology.github.io/gocam-py/
+
+name: Model
+description: A model of a biological program consisting of a set of causally connected
+  activities.
+from_schema: https://w3id.org/gocam
+attributes:
+  id:
+    name: id
+    id_prefixes:
+    - gomodel
+    description: The identifier of the model.
+    examples:
+    - value: gomodel:63f809ec00000701
+      description: A model representing tRNA repair and recycling
+    from_schema: https://w3id.org/gocam
+    rank: 1000
+    identifier: true
+    domain_of:
+    - Model
+    - Activity
+    - MoleculeNode
+    - Object
+    range: uriorcurie
+  title:
+    name: title
+    description: The human-readable descriptive title of the model
+    from_schema: https://w3id.org/gocam
+    rank: 1000
+    slot_uri: dct:title
+    domain_of:
+    - Model
+    required: true
+  taxon:
+    name: taxon
+    description: The primary taxon that the model is about
+    from_schema: https://w3id.org/gocam
+    rank: 1000
+    domain_of:
+    - Model
+    range: TaxonTermObject
+  additional_taxa:
+    name: additional_taxa
+    description: Additional taxa that the model is about
+    from_schema: https://w3id.org/gocam
+    rank: 1000
+    domain_of:
+    - Model
+    range: TaxonTermObject
+    multivalued: true
+  status:
+    name: status
+    description: The status of the model in terms of its progression along the developmental
+      lifecycle
+    from_schema: https://w3id.org/gocam
+    aliases:
+    - model state
+    rank: 1000
+    slot_uri: pav:status
+    domain_of:
+    - Model
+    range: ModelStateEnum
+  date_modified:
+    name: date_modified
+    description: The date that the model was last modified
+    from_schema: https://w3id.org/gocam
+    rank: 1000
+    slot_uri: dct:date
+    domain_of:
+    - Model
+  comments:
+    name: comments
+    description: Curator-provided comments about the model
+    from_schema: https://w3id.org/gocam
+    rank: 1000
+    slot_uri: rdfs:comment
+    domain_of:
+    - Model
+    multivalued: true
+  activities:
+    name: activities
+    description: All of the activities that are part of the model
+    comments:
+    - this slot is conditionally required. It is optional for models in development
+      state (because a curator may need to instantiate a Model before populating it
+      with activities), but is required for production models. See the associated
+      rule.
+    from_schema: https://w3id.org/gocam
+    rank: 1000
+    domain_of:
+    - Model
+    range: Activity
+    multivalued: true
+    inlined_as_list: true
+  molecules:
+    name: molecules
+    description: All of the molecule nodes that are part of the model.
+    from_schema: https://w3id.org/gocam
+    rank: 1000
+    domain_of:
+    - Model
+    range: MoleculeNode
+    multivalued: true
+    inlined_as_list: true
+  objects:
+    name: objects
+    description: All of the objects that are part of the model. This includes terms
+      as well as publications and database objects like gene. This is not strictly
+      part of the data managed by the model, it is for convenience, and should be
+      refreshed from outside.
+    from_schema: https://w3id.org/gocam
+    rank: 1000
+    domain_of:
+    - Model
+    range: Object
+    multivalued: true
+    inlined_as_list: true
+  provenances:
+    name: provenances
+    description: Model-level provenance information
+    from_schema: https://w3id.org/gocam
+    domain_of:
+    - Model
+    - Activity
+    - EvidenceItem
+    - Association
+    range: ProvenanceInfo
+    multivalued: true
+    inlined_as_list: true
+  query_index:
+    name: query_index
+    description: An optional object that contains the results of indexing a model
+      with various summary statistics and retrieval indices.
+    comments:
+    - This is typically not populated in the primary transactional store (OLTP processing),
+      because the values will be redundant with the primary edited components of the
+      model. It is intended to be populated in batch *after* editing, and then used
+      for generating reports, or for indexing in web applications.
+    from_schema: https://w3id.org/gocam
+    rank: 1000
+    domain_of:
+    - Model
+    range: QueryIndex
+rules:
+- preconditions:
+    slot_conditions:
+      status:
+        name: status
+        equals_string: production
+  postconditions:
+    slot_conditions:
+      activities:
+        name: activities
+        required: true
+  title: Production rules must have at least one activity
