@@ -1,0 +1,10 @@
+cle	valeur
+date_telechargement	2026-12-15T16:10:25+01:00
+source	https://current.geneontology.org/go-cams/json/{id}.json
+index	index_all_models.json
+md5_index	6fbbbcfde94d52ceaf33bd434ee4390b
+modeles_dans_index	1520
+telecharge	1516
+deja_present	4
+echec	0
+echecs_ids	
