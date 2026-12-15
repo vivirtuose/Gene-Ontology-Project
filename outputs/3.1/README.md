@@ -8,10 +8,22 @@ this annotation in the full GO file.
 | File | Content |
 |---|---|
 | `go_lignees.tsv` | One row per protein → GO term → Reactome event → parents → top-level pathway (3 244 rows) |
+| `go_lignees_summary.png` | Summary figure of the table (see below) |
 | `README.md` | This file |
 
-Produced by `scripts/analyses/go_lignees.py`, from the local files in `data/` only (no
-internet, no API).
+Produced by `scripts/analyses/go_lignees.py` (table) and `scripts/analyses/figure_go_lignees.py`
+(figure), from the local files in `data/` only (no internet, no API).
+
+![Summary figure](go_lignees_summary.png)
+
+- **A.** How Reactome makes a GO annotation: G6PI is in the pathway *Glycolysis* (depth 4 of
+  the Reactome tree), which Reactome translates into the GO term *canonical glycolysis*. One
+  decision, present in Reactome and in GO (§2, §6.1).
+- **B.** Where the cited event sits in the Reactome tree: mostly depth 3 to 5 (82 % of the
+  annotations citing a pathway); 238 annotations cite a reaction, which has no lineage in the
+  local files (§8.1).
+- **C.** Circularity: for 52 % of the (protein, GO term) pairs, Reactome is the only source in
+  the full GO file (`goa_support = reactome_only`, §6.2).
 
 ---
 
@@ -327,10 +339,12 @@ It is the only such case.
 
 ```
 python scripts/analyses/go_lignees.py
+python scripts/analyses/figure_go_lignees.py
 ```
 
-The script reads file paths from `outputs/1.3/config.py` and writes
-`outputs/3.1/go_lignees.tsv`.
+The first script reads file paths from `outputs/1.3/config.py` and writes
+`outputs/3.1/go_lignees.tsv`; the second reads this table and writes
+`outputs/3.1/go_lignees_summary.png`.
 
 ## 13. Glossary
 
