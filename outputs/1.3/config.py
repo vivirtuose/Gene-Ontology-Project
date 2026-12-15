@@ -3,18 +3,17 @@
 Tous les chemins partent de la racine du dépôt, quel que soit le dossier d'où le script est lancé.
 Versions, sources et md5 : outputs/1.3/00_versions.tsv.
 
-Usage, depuis un script de scripts/ :
+Usage, depuis un script de scripts/<dossier>/ :
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "outputs" / "1.3"))
     from config import CHEMINS, DATA
     gaf = pd.read_csv(CHEMINS["gaf_reactome"], sep="\t", comment="!", header=None)
-depuis un sous-dossier (ex. scripts/donnees/) :
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 Les fichiers .gz et .zip (un seul fichier dedans) se lisent directement avec pandas.
-Vérifier que tous les fichiers sont là : python scripts/config.py
+Vérifier que tous les fichiers sont là : python outputs/1.3/config.py
 """
 
 from pathlib import Path
 
-RACINE = Path(__file__).resolve().parents[1]
+RACINE = Path(__file__).resolve().parents[2]
 DATA = RACINE / "data"
 OUTPUTS = RACINE / "outputs"
 

@@ -5,7 +5,7 @@ Index  : réponse de https://api.geneontology.org/api/taxon/NCBITaxon:9606/model
          (liste de {"gocam": "http://model.geneontology.org/<id>"}), ou fichier texte
          d'URL / d'identifiants, un par ligne (ex. URL AmiGO).
 
-Usage (depuis la racine du dépôt ; chemins par défaut lus dans scripts/config.py) :
+Usage (depuis la racine du dépôt ; chemins par défaut lus dans outputs/1.3/config.py) :
     python scripts/donnees/telecharger_gocam.py              # index humain -> data/go-cams/json/
     python scripts/donnees/telecharger_gocam.py --index ma_selection.txt --sortie autre_dossier
 
@@ -28,7 +28,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "outputs" / "1.3"))
 from config import CHEMINS, GOCAM_DIR  # noqa: E402
 
 URL_MODELE = "https://current.geneontology.org/go-cams/json/{id}.json"

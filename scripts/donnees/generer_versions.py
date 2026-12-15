@@ -10,7 +10,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "outputs" / "1.3"))
 from config import CHEMINS, RACINE as ROOT  # noqa: E402
 
 TEXTE = {".obo", ".txt", ".tsv", ".csv"}  # md5 calculé sur le contenu en fins de ligne LF
