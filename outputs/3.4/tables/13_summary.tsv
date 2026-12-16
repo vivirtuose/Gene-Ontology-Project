@@ -1,0 +1,26 @@
+set	indicator	value
+GOA	proteins	17598
+GOA	pairs	122622
+GOA	top10pct_proteins	1760
+GOA	top10pct_pairs	49168
+GOA	top10pct_pair_share_pct	40.1
+GOA	median_pairs_per_protein	4.0
+GOA	max_pairs_per_protein	167
+GOA	max_protein	P01375 (TNF)
+GOA	gini	0.523
+GOA	panther_families	6652
+GOA	no_family_proteins	329
+GOA	no_family_pair_share_pct	0.9
+Reactome	proteins	2032
+Reactome	pairs	2808
+Reactome	top10pct_proteins	203
+Reactome	top10pct_pairs	733
+Reactome	top10pct_pair_share_pct	26.1
+Reactome	median_pairs_per_protein	1.0
+Reactome	max_pairs_per_protein	13
+Reactome	max_protein	P12931 (SRC)
+Reactome	gini	0.236
+Reactome	panther_families	997
+Reactome	no_family_proteins	7
+Reactome	no_family_pair_share_pct	0.4
+Reactome	top10_families_pair_share_pct	11.0
